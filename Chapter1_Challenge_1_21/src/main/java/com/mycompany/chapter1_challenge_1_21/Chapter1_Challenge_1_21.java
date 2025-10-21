@@ -2,7 +2,7 @@
 // Lottery Number Analyzer
 // Demonstrates arrays, string manipulation, and loops
 
-public class Chapter1_Challenge_1_2 {
+public class Chapter1_Challenge_1_21 {
     public static void main(String[] args) {
         String[] winningNumbers = {
             "12-34-56-78-90",
